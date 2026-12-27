@@ -1,4 +1,4 @@
-package com.alexduzi.sensors.temperature.processing;
+package com.alexduzi.sensors.temperature.processing.common;
 
 import java.time.Instant;
 import java.time.OffsetDateTime;
